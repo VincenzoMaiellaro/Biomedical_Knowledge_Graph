@@ -1,0 +1,42 @@
+# requirements.txt
+# Librerie principali per NLP, KG e analisi
+pandas
+numpy
+scikit-learn
+spacy
+networkx
+matplotlib
+jupyter
+plotly
+pickle5
+
+# Fuzzy matching and text processing
+rapidfuzz
+
+# Advanced NLP and embeddings
+transformers
+torch
+sentence-transformers
+
+# Clustering and advanced ML
+scikit-learn
+
+# HMER-QIO Breakthrough Algorithm Dependencies
+scipy  # Per ottimizzazione quantistica e calcoli avanzati
+tsne  # Per riduzione dimensionalità gerarchica
+dbscan  # Per clustering avanzato
+sklearn-manifold  # Per embedding multi-dimensionali
+hashlib  # Per quantum phase calculation (built-in)
+datetime  # Per adaptive learning timestamping (built-in)
+
+# Interfaccia web
+dash
+dash-bootstrap-components
+
+# Per KG avanzati (opzionale)
+rdflib
+neo4j
+
+# Per parsing OBO, XML e grafi
+obonet
+lxml

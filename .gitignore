@@ -1,0 +1,14 @@
+A_kg_builder/data/disease_ontology.obo
+A_kg_builder/data/hetionet-nodes.tsv
+A_kg_builder/data/hetionet-edges.sif
+A_kg_builder/data/mesh.xml
+A_kg_builder/data/csv/disease_alignment.csv
+A_kg_builder/data/csv/disease_ontology_clean.csv
+A_kg_builder/data/csv/hetionet_edges_clean.csv
+A_kg_builder/data/csv/hetionet_nodes_clean.csv
+A_kg_builder/data/csv/mesh_clean.csv
+A_kg_builder/data/knowledge_graph.gpickle
+B_textmining_integration/data/knowledge_graph_updated.gpickle
+
+# Exclude all JSON files
+*.json
